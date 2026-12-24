@@ -3,10 +3,10 @@
     "MX": {
       "currency": "MXN",
       "since": 1794243303,
-      "lastRun": 1798109669,
+      "lastRun": 1798119819,
       "lastFull": 1798109669,
-      "apps": 184750,
-      "withLow": 120859
+      "apps": 184769,
+      "withLow": 120888
     }
   },
   "note": "Precios en centavos de la moneda indicada. Fechas en segundos unix (UTC)."
